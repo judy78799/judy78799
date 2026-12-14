@@ -1,5 +1,5 @@
 <!-- Wave Header-->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3758FF&height=200&section=header&text=Minyeong's%20Github&fontSize=50&fontColor=FFFFFF"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3758FF&height=200&section=header&text=&fontSize=50&fontColor=FFFFFF"/>
 
 <h2>About Me</h2>
 
