@@ -9,7 +9,6 @@
 <h2>Currently</h2>
 
 - 🎙️ Building [VoxTrace](https://github.com/judy78799/VoxTrace) — robust Korean ASR for noisy audio
-- 🏁 Preparing for the AutoRAG Hackathon (2026.12)
 
 <h2>Experience</h2>
 
